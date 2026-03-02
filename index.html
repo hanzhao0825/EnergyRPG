@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Conduit — 连通引擎 V3.0</title>
+    <meta name="description" content="Project Conduit 硬核策略RPG原型 V3.0 — 管线充能 × 回合制战斗">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <!-- Header -->
+        <div id="game-header">
+            <h1>⚡ PROJECT CONDUIT</h1>
+            <span id="level-info"></span>
+            <span id="round-info"></span>
+            <button class="btn"
+                style="font-size:.75rem;padding:4px 10px;border-color:var(--e-yellow);color:var(--e-yellow)"
+                onclick="cheatWin()" title="GDD 6.2 一键获胜">⚡ 一键获胜</button>
+        </div>
+
+        <!-- Turn Order -->
+        <div id="turn-order">
+            <div id="turn-order-label">⏱ 行动顺序 (我方 → 敌方)</div>
+            <div id="turn-order-bar"></div>
+        </div>
+
+        <!-- Battle Area: 我方在左，敌方在右 (GDD 6.2 Rule 2) -->
+        <div id="battle-area">
+            <div id="party-area"></div>
+            <div id="enemy-area"></div>
+        </div>
+
+        <!-- Battle Log -->
+        <div id="battle-log"></div>
+    </div>
+
+    <!-- Tooltip -->
+    <div id="tooltip"></div>
+
+    <!-- Overlay (Rewards / Tavern / Prep / Formation / Intro) -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="ui.js"></script>
+    <script src="game.js"></script>
+</body>
+
+</html>
